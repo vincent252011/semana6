@@ -1,0 +1,4 @@
+{
+  "tipo": "Alcantarilla tapada",
+  "descripcion": "La comunidad reporta que una alcantariila del parque no funciona debido al mal manejo de basuras"
+}

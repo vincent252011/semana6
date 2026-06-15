@@ -1,0 +1,14 @@
+Al enviar una petición POST a la ruta `/registro` con los datos del usuario en formato JSON
+ el servidor recibe la información y la procesa. Luego devuelve una respuesta también en 
+ formato JSON con el estado de la solicitud y los datos recibidos
+
+donde se envía el nombre "Maria" y el mensaje "Hola comunidad" el servidor responde indicando que los datos fueron recibidos
+ correctamente y muestra los mismos valores enviados. Esto permite verificar que la comunicación entre el cliente y el servidor
+  funciona de manera adecuada y que los datos pueden ser recibidos y devueltos correctamente
+
+Respuesta obtenida:
+{
+"estado": "Datos recibidos",
+"nombre": "Maria",
+"mensaje": "Hola comunidad"
+}
